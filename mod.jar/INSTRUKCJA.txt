@@ -1,0 +1,31 @@
+JAK ZROBIC PLIK .JAR
+
+Sposob A - na komputerze
+1. Zainstaluj JDK 21 i Gradle 9.2.1.
+2. Rozpakuj folder, otworz w nim terminal i wpisz: gradle build
+3. Gotowy mod: build/libs/voidengine-2.2.0.jar
+
+Sposob B - przez GitHub, bez instalowania narzedzi
+1. Zaloz darmowe konto na github.com i nowe repozytorium.
+2. Wgraj rozpakowane pliki (Add file > Upload files).
+3. Sprawdz, czy jest plik .github/workflows/build.yml. Jesli nie
+   (ukryte foldery czasem sie nie wgrywaja): Add file > Create new file,
+   wpisz te sciezke i wklej zawartosc pliku.
+4. Zakladka Actions > build > poczekaj na zielony znaczek.
+5. Na dole strony pobierz "mod". W srodku jest plik .jar.
+
+INSTALACJA
+1. Zainstaluj Fabric Loader dla 1.21.11 (fabricmc.net/use).
+2. Do folderu mods wrzuc Fabric API (dla 1.21.11) oraz plik moda.
+
+TEST
+W swiecie z cheatami wpisz: /kill
+
+HOLOGRAM: strzalka w dol (otwiera i zamyka). Celuj w kafelek i kliknij lewym przyciskiem.
+JABLKA: poloz w skrzynce zlote jablko i otworz ja ponownie.
+
+KOSMETYKI: hologram > Skin, potem F5.
+ALERTY: smok, wither, warden, elder guardian, ghast.
+
+ZABOJSTWA: hologram > Opcje > Kille.
+TELEFON: hologram > Telefon. Aplikacje pobierasz w AppStar.
